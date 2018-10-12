@@ -1,5 +1,3 @@
-## Protocol Datasheet
-
 ### Motors
 
 ```
