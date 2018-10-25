@@ -26,6 +26,13 @@ SENSORS <id> <command>
              DATA - получить данные с сенсора
              INIT - реинициализоровать/инициализоровать сенсор
 ```
+### Sensors id's
+
+| 0 | Rear Left   |
+|---|-------------|
+| 1 | Front Left  |
+| 2 | Front Right |
+| 3 | Rear Right  |
 
 ## Head
 
