@@ -28,10 +28,11 @@ SENSORS <id> <command>
 ```
 ### Sensors id's
 
-| 0 | Rear Left   |
+| ID| Position    |
 |---|-------------|
-| 1 | Front Left  |
-| 2 | Front Right |
+| 0 | Front Left  |
+| 1 | Front Right |
+| 2 | Rear Right  |
 | 3 | Rear Right  |
 
 ## Head
