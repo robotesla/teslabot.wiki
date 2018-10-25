@@ -1,4 +1,4 @@
-## Motors
+# Motors
 
 ```
 MOTORS <command>
@@ -10,7 +10,7 @@ MOTORS <command>
        STOP_ACTION - остановить текущее действие
 ```
 
-## Eyes
+# Eyes
 
 ```
 EYE <id> <command>
@@ -19,14 +19,14 @@ EYE <id> <command>
          ON - включить подсветку дисплея
 ```
 
-## Sensors
+# Sensors
 
 ```
 SENSORS <id> <command>
              DATA - получить данные с сенсора
              INIT - реинициализоровать/инициализоровать сенсор
 ```
-### Sensors id's
+## Sensors id's
 
 | ID| Position    |
 |---|-------------|
@@ -35,7 +35,7 @@ SENSORS <id> <command>
 | 2 | Rear Right  |
 | 3 | Rear Right  |
 
-## Head
+# Head
 
 ```
 HEAD <command>
@@ -45,7 +45,7 @@ HEAD <command>
      STOP_ACTION - остановить текущее действие
 ```
 
-## Hands
+# Hands
 
 ```
 HANDS <id> <command>
@@ -54,7 +54,7 @@ HANDS <id> <command>
            ANIMATE <id> - проиграть анимацию для серв руки
 ```
 
-## System
+# System
 
 ```
 SYS <command>
@@ -64,7 +64,7 @@ SYS <command>
     DFU - перейти в режим обновления программного обеспечения
 ```
 
-## Emotions
+# Emotions
 
 | ID | Description            |
 |----|------------------------|
@@ -76,3 +76,41 @@ SYS <command>
 | 5  | Страх – ужас           |
 | 6  | Отвращение – омерзение |
 | 7  | Стыд – унижение        |
+
+# Examples for Arduino backend realisation
+**Special for Tihon** 🎉
+
+## Motors
+
+```
+SERVER> MOTORS MOVE_FORWARD 50
+ARDUINO> OK
+
+SERVER> MOTORS GET_ACTION
+ARDUINO> MOVE_FORWARD
+
+SERVER> MOTORS STOP_ACTION
+ARDUINO> OK
+```
+
+## Sensors
+
+```
+SERVER> SENSORS 0 DATA
+ARDUINO> 123.0
+```
+
+## System
+
+```
+SERVER> SYS BATTERY
+ARDUINO> 65.0
+```
+
+## Hands
+
+```
+SERVER> HANDS 0 SET (0, 10, 0, 10,
+                     10, 0, 10, 0)
+ARDUINO> OK
+```
