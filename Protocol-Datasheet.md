@@ -80,8 +80,6 @@ SYS <command>
 # Examples for Arduino backend realisation
 **Special for Tihon** 🎉
 
-## Motors
-
 ```
 SERVER> MOTORS MOVE_FORWARD 50
 ARDUINO> OK
@@ -91,25 +89,13 @@ ARDUINO> MOVE_FORWARD
 
 SERVER> MOTORS STOP_ACTION
 ARDUINO> OK
-```
 
-## Sensors
-
-```
 SERVER> SENSORS 0 DATA
 ARDUINO> 123.0
-```
 
-## System
-
-```
 SERVER> SYS BATTERY
 ARDUINO> 65.0
-```
 
-## Hands
-
-```
 SERVER> HANDS 0 SET (0, 10, 0, 10,
                      10, 0, 10, 0)
 ARDUINO> OK
