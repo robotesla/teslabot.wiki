@@ -33,7 +33,7 @@ SENSORS <id> <command>
 | 0 | Front Left  |
 | 1 | Front Right |
 | 2 | Rear Right  |
-| 3 | Rear Right  |
+| 3 | Rear Left   |
 
 # Head
 
