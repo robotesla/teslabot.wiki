@@ -9,6 +9,7 @@ MOTORS <command>
        GET_ACTION - получить текущее действие
        STOP_ACTION - остановить текущее действие
 ```
+![](https://www.touringmachine.com/images/PitchRollYaw.png)
 
 # Eyes
 
