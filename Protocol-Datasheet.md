@@ -23,7 +23,6 @@ EYE <id> <command>
 ```
 SENSORS <id> <command>
              DATA - получить данные с сенсора
-             INIT - реинициализоровать/инициализоровать сенсор
 ```
 ## Sensors id's
 
@@ -54,6 +53,14 @@ HANDS <id> <command>
            SET <positions array> - установить позиции серв для руки
            RESET - вернуть руку в начальное состояние
            ANIMATE <id> - проиграть анимацию для серв руки
+```
+
+# Stoppers
+
+```
+STOPPER <side>
+        LEFT - сработал стоппер слева
+        RIGHT - сработал стоппер справа
 ```
 
 # System
