@@ -56,10 +56,8 @@ HANDS <id> <command>
 ```
 
 # Stoppers
-**Answer from Arduino**
+**Sends Arduino**
 ```
-
-
 STOPPER <side> 
         LEFT - сработал концевик слева
         RIGHT - сработал концевик справа
